@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.template
+.idea
+.claude/
+CLAUDE.md
+.DS_Store
+
+# tooling, logs, local artefacts
+*.log
+.vscode/
